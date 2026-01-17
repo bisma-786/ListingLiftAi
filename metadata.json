@@ -1,0 +1,7 @@
+{
+  "name": "ListingLift AI",
+  "description": "A high-end real estate photo enhancement platform that uses AI to transform basic property photos into luxury listings, saving realtors thousands on professional staging and photography.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
